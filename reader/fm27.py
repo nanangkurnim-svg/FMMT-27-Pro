@@ -45,8 +45,11 @@ PROFILES = {
     # Steam 27.0.1+2494687 (compiled 2026-11-02): same layout as 0.9.2435 / 0.9.2524;
     # RTTI subobject offsets and vtable getters verified statically against game_plugin.dll
     "6AE8B5A4-17CB9000": Profile("FM27 27.0.1", -0x180, 0x20, 0x468, keeper_saves_summed=True, partial_records=True, clock_date=0x7F4, team_rosters=True, every_player=True),
+    # Steam 27.1.1+2511875 (compiled 2026-11-19): same layout as 27.0.1 / 0.9.2524;
+    # RTTI subobject offsets, vtable getters, and IL2CPP navigation symbols verified statically
+    "6AFF57A2-1849A000": Profile("FM27 27.1.1", -0x180, 0x20, 0x468, keeper_saves_summed=True, partial_records=True, clock_date=0x7F4, team_rosters=True, every_player=True),
 }
-LATEST = "6AF5C8C6-179AD000"
+LATEST = "6AFF57A2-1849A000"
 
 PLAYER_CLASS = ".?AVACTUAL_PLAYER@db@@"
 PLAYER_SUBOBJECT = 0x288  # all player offsets are relative to this sub-object's vtable

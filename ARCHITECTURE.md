@@ -4,7 +4,7 @@ This document summarizes the memory layout, scoring models, and direct Unity IL2
 
 ## 1. Engine Build & Memory Offsets (`reader/fm27.py`)
 
-Verified live against **FM27 27.0.1+2494687 (Steam)** (`game_plugin.dll` PE build ID `6AE8B5A4-17CB9000`, compiled `2026-11-02 16:09:08 UTC`):
+Verified against **FM27 27.1.1+2511875 (Steam)** (`6AFF57A2-1849A000`, compiled `2026-11-19 20:10:10 UTC`) and **FM27 27.0.1+2494687 (Steam)** (`6AE8B5A4-17CB9000`, compiled `2026-11-02 16:09:08 UTC`):
 
 | Structure | Constant | Offset | Type / Meaning |
 | --- | --- | --- | --- |

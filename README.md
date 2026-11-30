@@ -59,7 +59,7 @@ In Compare and Graphs, type a name to find a player.
 ## Requirements
 
 - Windows 10 or 11
-- Football Manager 27: Microsoft Store versions 0.9.2524.0 (engine build 6AF5C8C6-179AD000), 0.9.2435.0 (6AE8CF77-17969000), 0.9.2409.0 (6AE563A1-175DA000), 6ADFB11C-19E69000, and Steam version 27.0.1 (6AE8B5A4-17CB9000). Football Manager 26 (game version 26.3.2). The older game is still supported: the tool picks the right settings for the build it finds.
+- Football Manager 27: Steam versions **27.1.1** (`6AFF57A2-1849A000`) and **27.0.1** (`6AE8B5A4-17CB9000`), and Microsoft Store versions 0.9.2524.0 (`6AF5C8C6-179AD000`), 0.9.2435.0 (`6AE8CF77-17969000`), 0.9.2409.0 (`6AE563A1-175DA000`), `6ADFB11C-19E69000`. Football Manager 26 (game version 26.3.2). The older game is still supported: the tool picks the right settings for the build it finds.
 - Microsoft Edge (included with Windows) for the app window
 - To run from source: Python 3.12 or newer. The reader uses only the standard library.
 
